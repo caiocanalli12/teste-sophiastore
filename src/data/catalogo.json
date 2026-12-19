@@ -359,6 +359,15 @@
           "imagem": "/produtos/fake-piercings/6.jpeg",
           "material": "Semijoia Banhada a Ouro 18k com Zircônias",
           "descricao": "Fileira luminosa de zircônias cristalinas cravadas sobre aro dourado encorpado para um ponto de brilho sofisticado."
+        },
+        {
+          "id": "piercing-07",
+          "nome": "Piercing Fake Pérolas Clássico",
+          "preco": 40,
+          "quantidadeDisponivel": 2,
+          "imagem": "/produtos/fake-piercings/7.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Pérolas",
+          "descricao": "Aro delicado formado por pérolas luminosas intercaladas com detalhes dourados, trazendo charme clássico e leveza ao mix de orelha."
         }
       ]
     }
