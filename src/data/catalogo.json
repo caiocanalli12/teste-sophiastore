@@ -1,0 +1,366 @@
+{
+  "loja": {
+    "nome": "Sophia Store",
+    "subtitulo": "Pratas e Semijoias",
+    "whatsapp": "5519991315463",
+    "whatsappFormatado": "+55 19 99131-5463",
+    "instagram": "@sophiastore.tambau",
+    "instagramUrl": "https://instagram.com/sophiastore.tambau"
+  },
+  "categorias": [
+    {
+      "id": "brincos",
+      "nome": "Brincos",
+      "descricao": "Peças delicadas e sofisticadas para iluminar qualquer ocasião.",
+      "itens": [
+        {
+          "id": "brinco-01",
+          "nome": "Brinco Coração de Pérola",
+          "preco": 65,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/brincos/1.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Pérola",
+          "descricao": "Coração em pérola luminosa envolvido por moldura dourada lisa de brilho espelhado. Um clássico romântico e atemporal."
+        },
+        {
+          "id": "brinco-02",
+          "nome": "Brinco Coração Duplo",
+          "preco": 30,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/brincos/2.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Design em dois elos com coração vazado lapidado no topo sustentando um coração abaulado de acabamento polido."
+        },
+        {
+          "id": "brinco-03",
+          "nome": "Brinco Arabesco Cravejado",
+          "preco": 40,
+          "quantidadeDisponivel": 3,
+          "imagem": "/produtos/brincos/3.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Microzircônias",
+          "descricao": "Trama vazada inspirada em arabescos de alta joalheria, delicadamente cravejada com microzircônias cristalinas."
+        },
+        {
+          "id": "brinco-04",
+          "nome": "Brinco Fita Cravejada",
+          "preco": 45,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/brincos/4.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias",
+          "descricao": "Silhueta de fita dobrada que harmoniza o ouro polido espelhado com três fileiras contínuas de zircônias."
+        },
+        {
+          "id": "brinco-05",
+          "nome": "Brinco Pluma Cravejada",
+          "preco": 45,
+          "quantidadeDisponivel": 3,
+          "imagem": "/produtos/brincos/5.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias",
+          "descricao": "Contorno orgânico com recortes vazados e trilha iluminada de zircônias que acompanha a curva da orelha."
+        },
+        {
+          "id": "brinco-06",
+          "nome": "Brinco Coração Radiante",
+          "preco": 40,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/brincos/6.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias Baguete",
+          "descricao": "Coração vazado com borda cravejada e interior iluminado por cristais lapidação baguete em formato radiante."
+        },
+        {
+          "id": "brinco-07",
+          "nome": "Brinco Asa de Anjo Cravejada",
+          "preco": 45,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/brincos/7.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Microzircônias",
+          "descricao": "Asa esculpida em linhas douradas vazadas e leves, arrematada por uma base totalmente cravejada em pavê."
+        },
+        {
+          "id": "brinco-08",
+          "nome": "Argola Coração Cristal Cravejado",
+          "preco": 45,
+          "quantidadeDisponivel": 6,
+          "imagem": "/produtos/brincos/8.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônia Cristal",
+          "descricao": "Argola articulada de brilho polido com pingente de coração em cristal lapidado e auréola de microzircônias."
+        },
+        {
+          "id": "brinco-09",
+          "nome": "Brinco Gota Solitário Cravejado",
+          "preco": 50,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/brincos/9.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias",
+          "descricao": "Movimento sutil e sofisticação em gota vazada cravejada envolvendo um ponto de luz solitário de lapidação brilhante."
+        },
+        {
+          "id": "brinco-10",
+          "nome": "Brinco Coração Champagne",
+          "preco": 35,
+          "quantidadeDisponivel": 3,
+          "imagem": "/produtos/brincos/10.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias",
+          "descricao": "Base com ponto de luz em tom champagne delicadamente unida a um coração amplo inteiramente cravejado."
+        },
+        {
+          "id": "brinco-11",
+          "nome": "Brinco Gota Orgânica",
+          "preco": 40,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/brincos/11.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Gota alongada de design autoral com textura orgânica esculpida em relevo dourado, elegante e marcante."
+        },
+        {
+          "id": "brinco-12",
+          "nome": "Brinco Cascata de Estrelas",
+          "preco": 35,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/brincos/12.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k Acetinado",
+          "descricao": "Hastes curvas em movimento suave com três estrelas tridimensionais de acabamento dourado acetinado."
+        },
+        {
+          "id": "brinco-13",
+          "nome": "Brinco Trevo Quatro Cores",
+          "preco": 35,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/brincos/13.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias Coloridas",
+          "descricao": "Trevo de quatro corações texturizados em ouro com zircônias vibrantes nos tons laranja, lilás, rosa e verde esmeralda."
+        },
+        {
+          "id": "brinco-14",
+          "nome": "Brinco Losango Pérola Cravejado",
+          "preco": 40,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/brincos/14.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Pérola e Zircônias",
+          "descricao": "Pérola central luminosa emoldurada por um losango inteiramente cravejado em microzircônias cristalinas."
+        }
+      ]
+    },
+    {
+      "id": "colares",
+      "nome": "Colares",
+      "descricao": "Correntes e pingentes encantadores para iluminar o colo com elegância.",
+      "itens": [
+        {
+          "id": "colar-01",
+          "nome": "Colar Cristais Ônix e Esferas",
+          "preco": 70,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/1.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Cristais Ônix",
+          "descricao": "Corrente delicada adornada por cristais pretos lapidados intercalados com pequenas esferas douradas ao longo do colo."
+        },
+        {
+          "id": "colar-02",
+          "nome": "Colar Coração Espírito Santo",
+          "preco": 80,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/colares/2.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Pingente de coração com borda trançada, fundo canelado e a pomba do Espírito Santo esculpida em alto-relevo."
+        },
+        {
+          "id": "colar-03",
+          "nome": "Colar Esfera Diamantada",
+          "preco": 60,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/3.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Minimalismo sofisticado em corrente fina com esfera central de acabamento acetinado e recortes lapidados."
+        },
+        {
+          "id": "colar-04",
+          "nome": "Colar Nossa Senhora Aparecida Safira",
+          "preco": 80,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/4.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias Safira",
+          "descricao": "Corrente veneziana elegante com pingente de Nossa Senhora Aparecida detalhado e manto cravejado em zircônias azul safira."
+        },
+        {
+          "id": "colar-05",
+          "nome": "Colar Pérolas Intercaladas",
+          "preco": 70,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/colares/5.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Pérolas",
+          "descricao": "Clássico e feminino, une pérolas delicadas por toda a extensão em elos dourados finos para iluminar qualquer produção."
+        },
+        {
+          "id": "colar-06",
+          "nome": "Colar Corações de Cristal",
+          "preco": 60,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/6.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias Cristal",
+          "descricao": "Cinco pingentes de coração em zircônia cristal lapidada distribuídos de forma harmônica em corrente delicada."
+        },
+        {
+          "id": "colar-07",
+          "nome": "Colar Infinito Amor",
+          "preco": 55,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/colares/7.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Símbolo do infinito entrelaçado à palavra Amor em traço fluido de brilho polido — perfeito para presentear."
+        },
+        {
+          "id": "colar-08",
+          "nome": "Colar Gravatinha Coração Duplo",
+          "preco": 60,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/8.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Modelo gravatinha moderno com coração vazado no centro e fio pendente finalizado por um delicado coração liso."
+        },
+        {
+          "id": "colar-09",
+          "nome": "Colar Gravatinha Corações Inicial R",
+          "preco": 70,
+          "quantidadeDisponivel": 3,
+          "imagem": "/produtos/colares/9.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Gravatinha romântica com corações vazados em cascata e coração central polido gravado com a inicial R."
+        },
+        {
+          "id": "colar-10",
+          "nome": "Colar Cristais Arco-Íris",
+          "preco": 70,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/10.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Cristais Coloridos",
+          "descricao": "Corrente delicada com sete cristais lapidados em tons vibrantes distribuídos harmoniosamente ao longo do colo."
+        },
+        {
+          "id": "colar-11",
+          "nome": "Colar Fita Coração Água-Marinha",
+          "preco": 70,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/colares/11.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Cristal Água-Marinha",
+          "descricao": "Malha fita dourada de brilho líquido com pingente central de coração em cristal lapidado tom água-marinha."
+        },
+        {
+          "id": "colar-12",
+          "nome": "Colar Trevo Vazado Pontilhado",
+          "preco": 60,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/12.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Pingente de trevo vazado com contorno pontilhado delicado em corrente de elos finos — símbolo de sorte e elegância."
+        },
+        {
+          "id": "colar-13",
+          "nome": "Colar Malha Fita Clássico",
+          "preco": 60,
+          "quantidadeDisponivel": 6,
+          "imagem": "/produtos/colares/13.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Corrente malha fita laminada de caimento impecável e brilho espelhado. Perfeita para usar sozinha ou em mix de colares."
+        },
+        {
+          "id": "colar-14",
+          "nome": "Colar Corações Lisos Intercalados",
+          "preco": 70,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/14.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Corrente delicada intercalada por mini corações lisos polidos em toda a volta, trazendo romantismo sutil ao visual."
+        },
+        {
+          "id": "colar-15",
+          "nome": "Colar Cordão Fino",
+          "preco": 50,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/colares/15.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Clássico cordão baiano torcido de brilho intenso e textura sofisticada, ideal para uso diário ou composições."
+        },
+        {
+          "id": "colar-16",
+          "nome": "Colar Fé Cravejado Colorido",
+          "preco": 120,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/colares/16.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Microzircônias Coloridas",
+          "descricao": "Corrente veneziana delicada com pingente em formato de cruz formando a palavra Fé, cravejado em microzircônias multicoloridas."
+        },
+        {
+          "id": "colar-17",
+          "nome": "Colar Corrente Elos de Coração",
+          "preco": 60,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/colares/17.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Corrente encantadora inteiramente composta por elos em formato de corações vazados, leve, feminina e apaixonante."
+        }
+      ]
+    },
+    {
+      "id": "fake-piercings",
+      "nome": "Fake Piercings",
+      "descricao": "Estilo, modernidade e conforto para compor o mix de orelha sem precisar de furo.",
+      "itens": [
+        {
+          "id": "piercing-01",
+          "nome": "Piercing Fake Estrela Vazada",
+          "preco": 35,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/fake-piercings/1.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Design moderno em contorno de estrela dourada com acabamento espelhado e encaixe confortável sem necessidade de furo."
+        },
+        {
+          "id": "piercing-02",
+          "nome": "Piercing Fake Orgânico Ondulado",
+          "preco": 35,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/fake-piercings/2.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Aro de linhas orgânicas onduladas em ouro polido que traz textura contemporânea e leveza ao mix de orelha."
+        },
+        {
+          "id": "piercing-03",
+          "nome": "Piercing Fake Abaulado Liso",
+          "preco": 35,
+          "quantidadeDisponivel": 6,
+          "imagem": "/produtos/fake-piercings/3.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Modelo bold abaulado de volume elegante e brilho espelhado — o coringa indispensável para qualquer composição."
+        },
+        {
+          "id": "piercing-04",
+          "nome": "Piercing Fake Coração Vazado",
+          "preco": 35,
+          "quantidadeDisponivel": 4,
+          "imagem": "/produtos/fake-piercings/4.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Coração minimalista de traço delicado em ouro polido que abraça a orelha com charme e romantismo."
+        },
+        {
+          "id": "piercing-05",
+          "nome": "Piercing Fake Aro Minimalista",
+          "preco": 35,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/fake-piercings/5.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k",
+          "descricao": "Aro fino clássico finalizado com pequenas esferas nas pontas para encaixe suave e acabamento discreto."
+        },
+        {
+          "id": "piercing-06",
+          "nome": "Piercing Fake Cravejado Cristal",
+          "preco": 45,
+          "quantidadeDisponivel": 5,
+          "imagem": "/produtos/fake-piercings/6.jpeg",
+          "material": "Semijoia Banhada a Ouro 18k com Zircônias",
+          "descricao": "Fileira luminosa de zircônias cristalinas cravadas sobre aro dourado encorpado para um ponto de brilho sofisticado."
+        }
+      ]
+    }
+  ]
+}
